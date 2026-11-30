@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excel Sales &amp; Inventory Analysis | Ramzey Smith</title>
+  <meta name="description" content="An Excel PivotTable project using point-of-sale data to compare product sales and inform inventory review.">
+  <style>
+    :root { color-scheme: dark; font: 16px/1.6 system-ui, sans-serif; background: #0b1220; color: #f1f5f9; }
+    * { box-sizing: border-box; }
+    main { max-width: 960px; margin: auto; padding: 2rem 1.25rem 4rem; }
+    a { color: #a7f3d0; }
+    header { padding: 3.5rem 0 2rem; }
+    h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.08; margin: .3rem 0 1rem; }
+    h2 { font-size: 1.25rem; margin-top: 0; }
+    p { max-width: 68ch; }
+    .label { color: #a7f3d0; }
+    .download { display: inline-block; background: #a7f3d0; color: #0b1220; padding: .65rem 1rem; border-radius: .65rem; text-decoration: none; font-weight: 700; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1rem; }
+    .panel { padding: 1.25rem; background: #131e31; border: 1px solid #334155; border-radius: .9rem; margin-bottom: 1rem; }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: .45rem .2rem; border-bottom: 1px solid #334155; text-align: left; }
+    tbody th { font-weight: 400; }
+    td, thead th:last-child { text-align: right; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="index.html#projects">← Back to portfolio projects</a></nav>
+    <header>
+      <p class="label">Ramzey Smith · MATH 1112</p>
+      <h1>Excel Sales &amp; Inventory Analysis</h1>
+      <p>Which products and categories drive sales, and where should a store start when reviewing what to restock?</p>
+      <a class="download" href="excel-sales-analysis.xlsx" download>Download Excel workbook</a>
+    </header>
+    <section class="panel">
+      <h2>Sales at a glance</h2>
+      <p>The course dataset contains 10,825 point-of-sale line items totaling <strong>$33,175.49</strong> in recorded sales. sundaes, floats, and novelties led all categories with <strong>$19,216.07</strong>. The highest sales day was <strong>May 20, 2021</strong> at $1,728.71.</p>
+    </section>
+    <div class="grid">
+      <section class="panel"><h2>Sales by product type</h2><table><thead><tr><th scope="col">Product type</th><th scope="col">Sales</th></tr></thead><tbody><tr><th scope="row">sundaes, floats, and novelties</th><td>$19,216.07</td></tr>
+<tr><th scope="row">side</th><td>$5,558.67</td></tr>
+<tr><th scope="row">drink</th><td>$4,693.15</td></tr>
+<tr><th scope="row">candy</th><td>$3,707.60</td></tr></tbody></table></section>
+      <section class="panel"><h2>Top five products by sales</h2><table><thead><tr><th scope="col">Product</th><th scope="col">Sales</th></tr></thead><tbody><tr><th scope="row">Smores Sundae</th><td>$3,052.25</td></tr>
+<tr><th scope="row">Turtle Sundae</th><td>$2,518.35</td></tr>
+<tr><th scope="row">Pretzel</th><td>$2,491.58</td></tr>
+<tr><th scope="row">Pecan Pie Sundae</th><td>$1,849.50</td></tr>
+<tr><th scope="row">Worms in Dirt</th><td>$1,766.86</td></tr></tbody></table></section>
+    </div>
+    <section class="panel">
+      <h2>How the workbook works</h2>
+      <p>The workbook uses Excel PivotTables to group point-of-sale line items and sum the recorded price. Open <strong>POS Data</strong> for the source rows and the <strong>7 day</strong> and <strong>3 day and 5 Day</strong> tabs for examples of the coursework summaries.</p>
+      <p>Sales rankings identify products worth reviewing first. For a restock decision, compare how often those products sold with what is already on hand, then use the <strong>Ingredients</strong> and <strong>Current Inventory</strong> sheets to check what each product requires.</p>
+    </section>
+  </main>
+</body>
+</html>
